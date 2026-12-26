@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GEDDAM SHRINYA SUSHEELA — Portfolio</title>
+  <meta name="description" content="Portfolio of GEDDAM SHRINYA SUSHEELA — B.Sc. Internet of Things. Skills in Python, SQL, Oracle Database, Core Java, AI Tools, and analytical problem solving.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="monogram" aria-hidden="true">GSS</span>
+        <span class="brand-text">Shrinya Susheela</span>
+      </a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Portfolio</p>
+        <h1>GEDDAM SHRINYA SUSHEELA</h1>
+        <p class="subtitle">B.Sc. Internet of Things</p>
+        <p class="lead">
+          Focused on practical software, structured databases, AI tools, and clear problem solving.
+        </p>
+        <div class="cta-row">
+          <a href="#projects" class="btn btn-primary">View Project</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <div class="card about-card">
+          <p>
+            Hello! I am <strong>GEDDAM SHRINYA SUSHEELA</strong>, with an educational background in
+            <strong>B.Sc. Internet of Things</strong>.
+          </p>
+          <p>
+            My strengths combine technical skills in <strong>Python</strong>, <strong>SQL</strong>,
+            <strong>Oracle Database</strong>, and <strong>Core Java</strong> with analytical thinking,
+            attention to detail, English and written communication, and everyday AI tools.
+            I enjoy building simple, reliable applications that solve practical problems cleanly.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <article class="card skill-card">
+            <h3>Technical</h3>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>SQL</li>
+              <li>Oracle Database</li>
+              <li>Core Java</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>AI Skills</h3>
+            <ul class="tag-list">
+              <li>ChatGPT</li>
+              <li>Prompt Engineering</li>
+              <li>AI Tools</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Analytical Skills</h3>
+            <ul class="tag-list">
+              <li>Critical Thinking</li>
+              <li>Attention to Detail</li>
+              <li>Problem Solving</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Tools</h3>
+            <ul class="tag-list">
+              <li>GitHub</li>
+              <li>Figma</li>
+              <li>Canva</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Communication</h3>
+            <ul class="tag-list">
+              <li>English Communication</li>
+              <li>Written Communication</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <article class="card project-card">
+          <div class="project-body">
+            <div class="project-head">
+              <p class="project-kicker">Featured Project</p>
+              <h3>SARANYA BAKERY — Billing &amp; Profit/Loss App</h3>
+            </div>
+            <p class="project-desc">
+              A simple, mobile-friendly billing, inventory, waste tracking, and profit &amp; loss web
+              application built with Python, Flask, and SQLite. Designed around Indian rupees (₹)
+              so a shop worker can create bills quickly on a phone or desktop and review accurate reports.
+            </p>
+            <ul class="feature-list">
+              <li>Billing with quantity steppers, item search, <strong>% and flat ₹ discounts</strong>, and <strong>GST / tax</strong> using exact <code>Decimal</code> math.</li>
+              <li>Printable receipts, recent bill history, and <strong>Void / Cancel bill</strong> (restoring stock and excluding voided bills from reports).</li>
+              <li>Product add, edit (with stock conflict check), delete, quick restock, and waste log with undo — old bills stay unchanged using database snapshots.</li>
+              <li>Daily per-product and monthly profit &amp; loss reports (<code>Profit = Sales after discount without tax − Cost of sold or wasted items</code>).</li>
+              <li>Login with hashed passwords, CSRF protection, login rate limiting, nonce-based CSP, double-submit prevention, and <strong>16 passing pytest tests</strong>.</li>
+            </ul>
+            <ul class="tag-list tech-tags" aria-label="Technologies used">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>SQLite</li>
+              <li>HTML / CSS / JS</li>
+              <li>pytest</li>
+            </ul>
+            <div class="cta-row project-links">
+              <a href="https://github.com/gsrinya/saranya-bakery-billing" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                View on GitHub &rarr;
+              </a>
+            </div>
+            <p class="note">
+              Screenshots show sample demo data generated by <code>seed.py</code>, not real customer sales.
+            </p>
+          </div>
+
+          <div class="project-media">
+            <figure class="shot">
+              <img src="assets/bakery-receipt.png" alt="Printable receipt screen from SARANYA BAKERY billing app" loading="lazy">
+              <figcaption>Printable receipt view</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="assets/bakery-reports.png" alt="Daily profit and loss report screen from SARANYA BAKERY billing app" loading="lazy">
+              <figcaption>Daily profit &amp; loss report</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="card contact-card">
+          <p class="contact-intro">
+            Feel free to reach out by email or explore my work on GitHub.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:gsrinya@gmail.com" class="contact-item">
+              <span class="contact-label">Email</span>
+              <span class="contact-value" id="email-text">gsrinya@gmail.com</span>
+            </a>
+            <button type="button" class="btn btn-outline copy-btn" id="copy-email">Copy email</button>
+            <a href="https://github.com/gsrinya" class="contact-item" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/gsrinya</span>
+            </a>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 GEDDAM SHRINYA SUSHEELA</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const toggle = document.getElementById("menu-toggle");
+      const nav = document.getElementById("site-nav");
+      if (toggle && nav) {
+        toggle.addEventListener("click", () => {
+          const open = nav.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", String(open));
+        });
+        nav.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            nav.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      const copyBtn = document.getElementById("copy-email");
+      const status = document.getElementById("copy-status");
+      const email = "gsrinya@gmail.com";
+      if (copyBtn && status) {
+        copyBtn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(email);
+            status.textContent = "Email address copied to clipboard.";
+          } catch {
+            status.textContent = "Email: " + email;
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
