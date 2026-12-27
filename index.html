@@ -123,19 +123,19 @@
           <div class="project-body">
             <div class="project-head">
               <p class="project-kicker">Featured Project</p>
-              <h3>SARANYA BAKERY — Billing &amp; Profit/Loss App</h3>
+              <h3>SARANYA BAKERY — Owner Billing &amp; Customer Ordering App</h3>
             </div>
             <p class="project-desc">
-              A simple, mobile-friendly billing, inventory, waste tracking, and profit &amp; loss web
-              application built with Python, Flask, and SQLite. Designed around Indian rupees (₹)
-              so a shop worker can create bills quickly on a phone or desktop and review accurate reports.
+              A mobile-friendly bakery platform built with Python, Flask, and SQLite featuring an
+              <strong>Owner Admin Panel</strong> and a <strong>Customer Panel</strong> in Indian rupees (₹),
+              branded with a custom inline SVG <strong>Saranya</strong> dough-swirl, wheat-ear, and red thilak logo.
             </p>
             <ul class="feature-list">
-              <li>Billing with quantity steppers, item search, <strong>% and flat ₹ discounts</strong>, and <strong>GST / tax</strong> using exact <code>Decimal</code> math.</li>
-              <li>Printable receipts, recent bill history, and <strong>Void / Cancel bill</strong> (restoring stock and excluding voided bills from reports).</li>
-              <li>Product add, edit (with stock conflict check), delete, quick restock, and waste log with undo — old bills stay unchanged using database snapshots.</li>
-              <li>Daily per-product and monthly profit &amp; loss reports (<code>Profit = Sales after discount without tax − Cost of sold or wasted items</code>).</li>
-              <li>Login with hashed passwords, CSRF protection, login rate limiting, nonce-based CSP, double-submit prevention, and <strong>16 passing pytest tests</strong>.</li>
+              <li><strong>Owner &amp; Customer Split:</strong> Unified two-column login where the server always decides the role from the database, redirects visitors back to their requested page, sends customers away from owner pages with no data exposed, enforces CSRF, rate limiting, 60-min idle timeout, hashed single-use password resets, and nonce-based CSP.</li>
+              <li><strong>Online Ordering &amp; Payments:</strong> Public <code>/shop</code>, guest-friendly cart, server-computed checkout with <strong>atomic stock checks</strong> (preventing two customers from buying the last item), pickup/delivery queue (<code>/admin/orders</code>), <strong>Razorpay test-mode</strong> HMAC-SHA256 verification (<code>rzp_test_</code> only), downloadable bills, and SMTP email / WhatsApp sharing.</li>
+              <li><strong>Billing, Loyalty &amp; Reports:</strong> <code>Decimal</code> math for %/flat ₹ discounts and GST, bill voiding, immutable snapshots, rolling 90-day <strong>Gold · Star / Silver · Regular / Bronze · Normal</strong> loyalty badges, bulk/regular filters, and accessible inline SVG profit &amp; loss charts with non-color-only loss markers.</li>
+              <li><strong>Festive Themes &amp; Offers:</strong> 6 South Indian festive themes (plus Eid al-Fitr &amp; Christmas), 38-entry multi-faith calendar with solemn-day pausing, festival specials, auto percent/flat/combo offers with below-cost warnings, and server-enforced Star-only events.</li>
+              <li><strong>Verified Quality:</strong> <strong>37 passing pytest tests</strong> covering billing math, RBAC, redirects, concurrent last-item race safety, Razorpay signature verification, mocked SMTP, and loyalty calculations.</li>
             </ul>
             <ul class="tag-list tech-tags" aria-label="Technologies used">
               <li>Python</li>
