@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GEDDAM SHRINYA SUSHEELA — Portfolio</title>
   <meta name="description" content="Portfolio of GEDDAM SHRINYA SUSHEELA — B.Sc. Internet of Things. Skills in Python, SQL, Oracle Database, Core Java, AI Tools, and analytical problem solving.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,6 +25,7 @@
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
+        <a href="https://github.com/gsrinya" class="btn btn-primary nav-gh" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
       </nav>
     </div>
   </header>
@@ -29,17 +33,39 @@
   <main id="top">
     <!-- Hero -->
     <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow">Portfolio</p>
-        <h1>GEDDAM SHRINYA SUSHEELA</h1>
-        <p class="subtitle">B.Sc. Internet of Things</p>
-        <p class="lead">
-          Focused on practical software, structured databases, AI tools, and clear problem solving.
-        </p>
-        <div class="cta-row">
-          <a href="#projects" class="btn btn-primary">View Project</a>
-          <a href="#contact" class="btn btn-outline">Contact Me</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio &middot; 2026</p>
+          <h1>GEDDAM SHRINYA SUSHEELA</h1>
+          <p class="subtitle">B.Sc. Internet of Things</p>
+          <p class="lead">
+            Focused on practical software, structured databases, AI tools, and clear problem solving.
+          </p>
+          <div class="cta-row">
+            <a href="#projects" class="btn btn-primary">Explore Saranya Bakery &rarr;</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
         </div>
+
+        <aside class="snapshot-card" aria-label="At a glance summary">
+          <p class="snapshot-kicker">At a Glance</p>
+          <div class="snapshot-row">
+            <span class="snapshot-label">Featured App</span>
+            <span class="snapshot-val">SARANYA BAKERY (Live)</span>
+          </div>
+          <div class="snapshot-row">
+            <span class="snapshot-label">Core Stack</span>
+            <span class="snapshot-val">Python &middot; Flask &middot; SQLite</span>
+          </div>
+          <div class="snapshot-row">
+            <span class="snapshot-label">Database Skills</span>
+            <span class="snapshot-val">SQL &middot; Oracle Database</span>
+          </div>
+          <div class="snapshot-row">
+            <span class="snapshot-label">Automated Tests</span>
+            <span class="snapshot-val">48 passing pytest tests</span>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -120,53 +146,115 @@
       <div class="container">
         <h2>Projects</h2>
         <article class="card project-card">
-          <div class="project-body">
-            <div class="project-head">
+          <div class="project-head-row">
+            <div>
               <p class="project-kicker">Featured Project</p>
-              <h3>SARANYA BAKERY — Owner Billing &amp; Customer Ordering App</h3>
+              <h3>SARANYA BAKERY &mdash; Full-Stack Bakery Billing &amp; Online Ordering App</h3>
             </div>
-            <p class="project-desc">
-              A mobile-friendly bakery platform built with Python, Flask, and SQLite featuring an
-              <strong>Owner Admin Panel</strong> and a <strong>Customer Panel</strong> in Indian rupees (₹),
-              branded with a custom inline SVG <strong>Saranya</strong> dough-swirl, wheat-ear, and red thilak logo.
-            </p>
-            <ul class="feature-list">
-              <li><strong>Owner &amp; Customer Split:</strong> Unified two-column login where the server always decides the role from the database, redirects visitors back to their requested page, sends customers away from owner pages with no data exposed, enforces CSRF, rate limiting, 60-min idle timeout, hashed single-use password resets, and nonce-based CSP.</li>
-              <li><strong>Online Ordering &amp; Payments:</strong> Public <code>/shop</code>, guest-friendly cart, server-computed checkout with <strong>atomic stock checks</strong> (preventing two customers from buying the last item), pickup/delivery queue (<code>/admin/orders</code>), <strong>Razorpay test-mode</strong> HMAC-SHA256 verification (<code>rzp_test_</code> only), downloadable bills, and SMTP email / WhatsApp sharing.</li>
-              <li><strong>Billing, Loyalty &amp; Reports:</strong> <code>Decimal</code> math for %/flat ₹ discounts and GST, bill voiding, immutable snapshots, rolling 90-day <strong>Gold · Star / Silver · Regular / Bronze · Normal</strong> loyalty badges, bulk/regular filters, and accessible inline SVG profit &amp; loss charts with non-color-only loss markers.</li>
-              <li><strong>Festive Themes &amp; Offers:</strong> 6 South Indian festive themes (plus Eid al-Fitr &amp; Christmas), 38-entry multi-faith calendar with solemn-day pausing, festival specials, auto percent/flat/combo offers with below-cost warnings, and server-enforced Star-only events.</li>
-              <li><strong>Verified Quality:</strong> <strong>37 passing pytest tests</strong> covering billing math, RBAC, redirects, concurrent last-item race safety, Razorpay signature verification, mocked SMTP, and loyalty calculations.</li>
-            </ul>
-            <ul class="tag-list tech-tags" aria-label="Technologies used">
-              <li>Python</li>
-              <li>Flask</li>
-              <li>SQLite</li>
-              <li>HTML / CSS / JS</li>
-              <li>pytest</li>
-            </ul>
-            <div class="cta-row project-links">
-              <a href="https://saranya-bakery-web-production.up.railway.app/shop" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                Live Demo &rarr;
-              </a>
-              <a href="https://github.com/gsrinya/saranya-bakery-billing" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
-                View on GitHub &rarr;
-              </a>
-            </div>
-            <p class="note">
-              Screenshots show sample demo data generated by <code>seed.py</code>, not real customer sales.
-            </p>
+            <span class="live-badge"><span class="live-dot" aria-hidden="true"></span>Live on Railway</span>
           </div>
 
-          <div class="project-media">
-            <figure class="shot">
-              <img src="assets/bakery-receipt.png" alt="Printable receipt screen from SARANYA BAKERY billing app" loading="lazy">
-              <figcaption>Printable receipt view</figcaption>
-            </figure>
-            <figure class="shot">
-              <img src="assets/bakery-reports.png" alt="Daily profit and loss report screen from SARANYA BAKERY billing app" loading="lazy">
-              <figcaption>Daily profit &amp; loss report</figcaption>
-            </figure>
+          <p class="project-desc">
+            A mobile-friendly bakery platform built with Python, Flask, and SQLite featuring an
+            <strong>Owner Admin Panel</strong> and a <strong>Customer Panel</strong> in Indian rupees (&#8377;),
+            branded with a custom inline SVG <strong>Saranya</strong> dough-swirl, wheat-ear, and red thilak logo.
+          </p>
+
+          <div class="highlight-grid">
+            <div class="hl-card">
+              <h4>Owner &amp; Customer Split</h4>
+              <p>
+                Two-column login where the server decides roles from the database, CSRF protection,
+                rate limiting, nonce CSP, hashed single-use password resets, and secret-code owner
+                sign-up + one-time invites.
+              </p>
+            </div>
+
+            <div class="hl-card">
+              <h4>Storefront, Studio Photos &amp; Cart</h4>
+              <p>
+                Public <code>/shop</code> with 13 built-in studio bakery photos, inline
+                <code>+</code> &rarr; <code>&minus; qty +</code> stepper, pinned floating bottom
+                <strong>CART</strong> bar, wishlist, one-time in-app restock alerts (&ldquo;Remind me&rdquo;),
+                and Egg / Eggless labels.
+              </p>
+            </div>
+
+            <div class="hl-card">
+              <h4>Menu Combos, Events &amp; Bulk Orders</h4>
+              <p>
+                Combo for 1 Person, Combo for 2 People, Parties, House Parties, and Other Events
+                (shows All Events &amp; Gatherings first, then combos for all 5 gatherings). Separate
+                Bulk Orders Menu with owner approval before payment.
+              </p>
+            </div>
+
+            <div class="hl-card">
+              <h4>Pre-Orders, Charges &amp; Razorpay</h4>
+              <p>
+                Event Pre-Orders with notice period (including out-of-stock pre-order combos),
+                customer self-cancellation before prep with stock restore &amp; pending refund
+                tracking, online-only platform/delivery fees with free-delivery progress, and
+                Razorpay Test Mode verification.
+              </p>
+            </div>
+
+            <div class="hl-card hl-wide">
+              <h4>Billing, Loyalty, Themes &amp; Tests</h4>
+              <p>
+                <code>Decimal</code> GST &amp; discount math, immutable bills, rolling loyalty + Star
+                Membership subscription &amp; exact-birthday once-a-year offers, South Indian festive
+                themes, inline SVG profit &amp; loss charts with non-color-only loss markers, and
+                <strong>48 passing pytest tests</strong>.
+              </p>
+            </div>
           </div>
+
+          <div class="shots-section">
+            <p class="shots-kicker">App Screenshots (Sample Data)</p>
+            <div class="shots-grid">
+              <figure class="shot">
+                <img src="assets/bakery-shop.png" alt="SARANYA BAKERY storefront menu showing studio product photos, inline stepper, and floating cart bar" loading="lazy">
+                <figcaption>Storefront Menu, Studio Photos &amp; Floating Cart Bar</figcaption>
+              </figure>
+              <figure class="shot">
+                <img src="assets/bakery-events.png" alt="SARANYA BAKERY Other Events tab displaying all 5 gathering categories and combos" loading="lazy">
+                <figcaption>Other Events &amp; Gathering Combos</figcaption>
+              </figure>
+              <figure class="shot">
+                <img src="assets/bakery-reports.png" alt="SARANYA BAKERY daily profit and loss report with inline SVG charts" loading="lazy">
+                <figcaption>Daily Profit &amp; Loss Report</figcaption>
+              </figure>
+              <figure class="shot">
+                <img src="assets/bakery-receipt.png" alt="SARANYA BAKERY printable tax invoice and GST receipt" loading="lazy">
+                <figcaption>Printable Receipt &amp; GST Breakdown</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <ul class="tag-list tech-tags" aria-label="Technologies used">
+            <li>Python</li>
+            <li>Flask</li>
+            <li>SQLite</li>
+            <li>HTML / CSS / JS</li>
+            <li>pytest</li>
+            <li>Railway</li>
+          </ul>
+
+          <div class="cta-row project-links">
+            <a href="https://saranya-bakery-web-production.up.railway.app/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              Live App &rarr;
+            </a>
+            <a href="https://github.com/gsrinya/saranya-bakery-billing" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+
+          <p class="note mono-note">
+            Single Live URL: <a href="https://saranya-bakery-web-production.up.railway.app/" target="_blank" rel="noopener noreferrer">https://saranya-bakery-web-production.up.railway.app/</a>
+            &nbsp;&middot;&nbsp;
+            GitHub: <a href="https://github.com/gsrinya/saranya-bakery-billing" target="_blank" rel="noopener noreferrer">github.com/gsrinya/saranya-bakery-billing</a>
+          </p>
         </article>
       </div>
     </section>
