@@ -3,325 +3,496 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GEDDAM SHRINYA SUSHEELA — Portfolio</title>
-  <meta name="description" content="Portfolio of GEDDAM SHRINYA SUSHEELA — B.Sc. Internet of Things. Skills in Python, SQL, Oracle Database, Core Java, AI Tools, and analytical problem solving.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <title>Geddam Shrinya Susheela — Portfolio</title>
+  <meta name="description" content="Portfolio of Geddam Shrinya Susheela (B.Sc. Internet of Things) featuring Saranya Bakery — a full-stack Python, Flask, SQLite, and Leaflet/OpenStreetMap web application.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Home">
-        <span class="monogram" aria-hidden="true">GSS</span>
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">GS</span>
         <span class="brand-text">Shrinya Susheela</span>
       </a>
-      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
       </button>
-      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
+        <a href="#project">Project</a>
+        <a href="#features">Features</a>
+        <a href="#gallery">Screenshots</a>
         <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="https://github.com/gsrinya" class="btn btn-primary nav-gh" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+        <a href="#contact" class="nav-cta">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero">
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Portfolio &middot; 2026</p>
-          <h1>GEDDAM SHRINYA SUSHEELA</h1>
-          <p class="subtitle">B.Sc. Internet of Things</p>
-          <p class="lead">
-            Focused on practical software, structured databases, AI tools, and clear problem solving.
+          <span class="eyebrow">B.Sc. Internet of Things &middot; AI Prompt Engineering Intern</span>
+          <h1>Geddam Shrinya Susheela</h1>
+          <p class="hero-lead">
+            IoT undergraduate with hands-on experience building database-driven Python applications and designing clean, user-centered interfaces in Figma. My flagship project, <strong>Saranya Bakery</strong>, unifies in-store billing, online ordering, live OpenStreetMap delivery tracking, and separate Owner, Customer, and Rider portals.
           </p>
-          <div class="cta-row">
-            <a href="#projects" class="btn btn-primary">Explore Saranya Bakery &rarr;</a>
-            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          <div class="hero-actions">
+            <a href="https://saranya-bakery-web-production.up.railway.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Open Live App &rarr;
+            </a>
+            <a href="https://saranya-bakery-web-production.up.railway.app/demo-tracking" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+              Try Tracking Demo
+            </a>
+            <a href="https://github.com/gsrinya/saranya-bakery-billing" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              View GitHub Code
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span>Kakinada, Andhra Pradesh, India</span>
+            <span aria-hidden="true">&middot;</span>
+            <span><a href="mailto:gsrinya@gmail.com">gsrinya@gmail.com</a></span>
+            <span aria-hidden="true">&middot;</span>
+            <span><a href="https://github.com/gsrinya" target="_blank" rel="noopener noreferrer">github.com/gsrinya</a></span>
+            <span aria-hidden="true">&middot;</span>
+            <span><a href="https://www.linkedin.com/in/srinya-geddam-59747b403" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
           </div>
         </div>
 
-        <aside class="snapshot-card" aria-label="At a glance summary">
-          <p class="snapshot-kicker">At a Glance</p>
-          <div class="snapshot-row">
-            <span class="snapshot-label">Featured App</span>
-            <span class="snapshot-val">SARANYA BAKERY (Live)</span>
-          </div>
-          <div class="snapshot-row">
-            <span class="snapshot-label">Core Stack</span>
-            <span class="snapshot-val">Python &middot; Flask &middot; SQLite</span>
-          </div>
-          <div class="snapshot-row">
-            <span class="snapshot-label">Database Skills</span>
-            <span class="snapshot-val">SQL &middot; Oracle Database</span>
-          </div>
-          <div class="snapshot-row">
-            <span class="snapshot-label">Automated Tests</span>
-            <span class="snapshot-val">48 passing pytest tests</span>
-          </div>
-        </aside>
+        <div class="hero-showcase" aria-label="Saranya Bakery live desktop and mobile previews">
+          <figure class="device-desktop">
+            <img src="assets/demo-tracking-desktop.png" alt="Saranya Bakery live desktop Demo Mode delivery tracking map using Leaflet and OpenStreetMap">
+          </figure>
+          <figure class="device-phone">
+            <img src="assets/mobile-home.png" alt="Saranya Bakery mobile home screen with search bar, categories, offer banner, and bottom navigation bar">
+          </figure>
+        </div>
       </div>
     </section>
 
-    <!-- About -->
-    <section id="about" class="section">
+    <!-- Honest Project Facts Strip (verified facts only) -->
+    <section class="facts-strip" aria-label="Verified project facts">
+      <div class="container facts-grid">
+        <div class="fact-item">
+          <strong>52 / 52</strong>
+          <span>Automated pytest checks passing</span>
+        </div>
+        <div class="fact-item">
+          <strong>3 Roles</strong>
+          <span>Owner, Customer &amp; Delivery Rider</span>
+        </div>
+        <div class="fact-item">
+          <strong>Self-Hosted</strong>
+          <span>Leaflet 1.9.4 + live OpenStreetMap</span>
+        </div>
+        <div class="fact-item">
+          <strong>Responsive</strong>
+          <span>360px phone, 670px narrow &amp; 1440px laptop</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education -->
+    <section class="section" id="about">
       <div class="container">
-        <h2>About</h2>
-        <div class="card about-card">
-          <p>
-            Hello! I am <strong>GEDDAM SHRINYA SUSHEELA</strong>, with an educational background in
-            <strong>B.Sc. Internet of Things</strong>.
+        <div class="section-head">
+          <span class="section-kicker">About Me</span>
+          <h2>Curious problem solver focused on clear, reliable software</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="card">
+            <h3>Profile</h3>
+            <p>
+              I am <strong>Geddam Shrinya Susheela</strong>, an IoT undergraduate seeking an entry-level role in <strong>software development, IoT, or UI/UX</strong>. I enjoy turning real-world workflows into simple, mobile-friendly software &mdash; combining structured SQL databases, careful server-side validation, clean layouts, and thoughtful UX details like keyboard accessibility and reduced-motion animations.
+            </p>
+            <h3 style="margin-top:18px;">Experience</h3>
+            <div class="edu-block">
+              <div class="edu-degree">AI Prompt Engineering Intern &mdash; Glossary Soft Tech Pvt. Ltd.</div>
+              <div class="edu-meta">05/2026 &ndash; 06/2026 &middot; 2 Months &middot; Online</div>
+            </div>
+            <ul class="clean-list">
+              <li>Completed an internship focused on ChatGPT and prompt engineering.</li>
+              <li>Gained exposure to prompt-engineering concepts and AI-assisted tasks.</li>
+              <li>Practised creating and refining prompts for different requirements.</li>
+            </ul>
+            <h3 style="margin-top:18px;">Leadership &amp; Activities</h3>
+            <p style="font-size:0.92rem; margin:0;">
+              <strong>Class Representative, Department of IoT</strong> &mdash; Coordinated announcements, schedules, and departmental activities for 40+ students.
+            </p>
+          </article>
+
+          <article class="card edu-card">
+            <h3>Education</h3>
+            <div class="edu-block">
+              <div class="edu-degree">B.Sc. in Internet of Things (IoT)</div>
+              <div class="edu-meta">Pithapur Rajah&rsquo;s Government Degree College (Autonomous), Adikavi Nannaya University (AKNU)</div>
+              <div class="edu-meta">09/2024 &ndash; 05/2027 &middot; Kakinada</div>
+            </div>
+            <div class="edu-block">
+              <div class="edu-degree">Class XII (CBSE)</div>
+              <div class="edu-meta">Saranya Concept School &middot; 2022 &ndash; 2024 &middot; G. Vemavaram</div>
+            </div>
+            <div class="edu-block">
+              <div class="edu-degree">Class X (CBSE)</div>
+              <div class="edu-meta">Saranya Concept School &middot; 2021 &ndash; 2022 &middot; G. Vemavaram</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project Case Study -->
+    <section class="section section-alt" id="project">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Featured Case Study</span>
+          <h2>Saranya Bakery — Billing, Storefront &amp; Live Delivery Platform</h2>
+          <p class="section-sub">
+            Built end-to-end with <strong>Python, Flask, SQLite, HTML/CSS/JS, and Leaflet + OpenStreetMap</strong>, deployed live over HTTPS on Railway.
           </p>
-          <p>
-            My strengths combine technical skills in <strong>Python</strong>, <strong>SQL</strong>,
-            <strong>Oracle Database</strong>, and <strong>Core Java</strong> with analytical thinking,
-            attention to detail, English and written communication, and everyday AI tools.
-            I enjoy building simple, reliable applications that solve practical problems cleanly.
-          </p>
+        </div>
+
+        <div class="case-grid">
+          <article class="card">
+            <span class="step-num">01 · Problem</span>
+            <h3>One connected system for shop counter &amp; online customers</h3>
+            <p>
+              Small bakeries often juggle paper bills, phone orders, manual stock counts, and unclear delivery updates. Saranya Bakery unifies counter billing, profit-and-loss reporting, online ordering, festival offers, bulk event inquiries, and doorstep delivery tracking under one secure web app.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="step-num">02 · Architecture</span>
+            <h3>Server-verified prices, roles &amp; SQLite integrity</h3>
+            <p>
+              Every price, discount, GST amount, platform/delivery fee, and stock deduction is calculated inside SQLite transactions on the server. Safe idempotent table migrations keep old bills and reports intact when products, offers, or schema constraints evolve.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="step-num">03 · Craft &amp; QA</span>
+            <h3>Tested across real phone, tablet &amp; desktop screens</h3>
+            <p>
+              Built with automated tests covering billing math, stock limits, loyalty tiers, offer eligibility, rider GPS isolation, and legacy DB migration. Visual QA caught and fixed real bugs including OpenStreetMap referrer headers, Jinja2 macro context, narrow 670px table overflow, and login tab wrapping.
+            </p>
+          </article>
+        </div>
+
+        <div class="tech-pills" aria-label="Technologies used">
+          <span class="pill">Python</span>
+          <span class="pill">Flask</span>
+          <span class="pill">SQLite</span>
+          <span class="pill">Leaflet 1.9.4</span>
+          <span class="pill">OpenStreetMap</span>
+          <span class="pill">HTML5 / CSS3</span>
+          <span class="pill">Vanilla JS</span>
+          <span class="pill">pytest</span>
+          <span class="pill">Railway HTTPS</span>
+          <span class="pill">GitHub</span>
+        </div>
+
+        <div class="project-links-bar">
+          <a href="https://saranya-bakery-web-production.up.railway.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Web App &rarr;</a>
+          <a href="https://saranya-bakery-web-production.up.railway.app/shop" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Browse Menu</a>
+          <a href="https://saranya-bakery-web-production.up.railway.app/demo-tracking" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">Demo Delivery Tracking</a>
+          <a href="https://github.com/gsrinya/saranya-bakery-billing" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Source Code on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Filterable Feature Matrix -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">What&rsquo;s New &amp; Included</span>
+          <h2>Complete Feature Breakdown</h2>
+          <p class="section-sub">Filter by area to inspect every capability shipped in Saranya Bakery.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter features">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="tracking" role="tab" aria-selected="false">Delivery &amp; Maps</button>
+          <button type="button" class="filter-btn" data-filter="desktop" role="tab" aria-selected="false">Desktop UX</button>
+          <button type="button" class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile UX</button>
+          <button type="button" class="filter-btn" data-filter="owner" role="tab" aria-selected="false">Owner &amp; Reports</button>
+          <button type="button" class="filter-btn" data-filter="security" role="tab" aria-selected="false">Security</button>
+        </div>
+
+        <div class="features-grid" id="features-grid">
+          <article class="feat-card" data-cat="tracking">
+            <span class="feat-tag tag-tracking">Delivery &amp; Maps</span>
+            <h3>Order Placed &amp; Delivered Animations</h3>
+            <p>Short SVG bakery box closing + tick animation strictly once after order save, and a once-ever celebration when delivered. Includes Close button, Escape key, and respects <code>prefers-reduced-motion</code>.</p>
+          </article>
+
+          <article class="feat-card" data-cat="tracking">
+            <span class="feat-tag tag-tracking">Delivery &amp; Maps</span>
+            <h3>5-Step Status &amp; Leaflet / OSM Map</h3>
+            <p>Placed &rarr; Accepted &rarr; Preparing &rarr; Out for delivery &rarr; Delivered (or Cancelled). Self-hosted Leaflet 1.9.4 renders live OpenStreetMap tiles with proper credit, bakery pin, and doorstep pin copied onto each order.</p>
+          </article>
+
+          <article class="feat-card" data-cat="tracking">
+            <span class="feat-tag tag-tracking">Delivery &amp; Maps</span>
+            <h3>Secure Rider Portal &amp; 10s Live GPS</h3>
+            <p>Owner-managed rider accounts with a dedicated Rider tab on login. Explicit GPS permission shares position every 10 seconds during active delivery and stops automatically on delivery or cancel, with honest stale/unavailable fallback.</p>
+          </article>
+
+          <article class="feat-card" data-cat="tracking">
+            <span class="feat-tag tag-tracking">Delivery &amp; Maps</span>
+            <h3>Portfolio Demo Mode (/demo-tracking)</h3>
+            <p>Public simulated rider route clearly labelled as <strong>DEMO MODE</strong> with Play/Pause/Reset controls and animation preview buttons — completely isolated from real customer orders and live GPS endpoints.</p>
+          </article>
+
+          <article class="feat-card" data-cat="desktop">
+            <span class="feat-tag tag-desktop">Desktop UX</span>
+            <h3>Two-Row Responsive Top Bar (&ge; 600px)</h3>
+            <p>Row 1 holds the custom Saranya logo, Account icon, Cart icon with live count, and Login/Logout. Row 2 holds Delivery address, Home, Menu, Bulk Orders, Events &amp; Offers, My Orders, Wishlist tag icon, and Search. Bottom bar stays hidden on desktop even at ~670px.</p>
+          </article>
+
+          <article class="feat-card" data-cat="desktop">
+            <span class="feat-tag tag-desktop">Desktop UX</span>
+            <h3>My Account Side Menu &amp; Wider Layouts</h3>
+            <p>Sticky sidebar shared across 9 account pages (Profile, Orders, Addresses, Wishlist, Coupons, Loyalty, Reminders, Payments, Help, Logout), responsive 2&ndash;5 column product grid, sticky Cart summary side panel, 2-column order history, and side-by-side tracking map.</p>
+          </article>
+
+          <article class="feat-card" data-cat="desktop">
+            <span class="feat-tag tag-desktop">Desktop UX</span>
+            <h3>Keyboard Accessibility &amp; Focus Rings</h3>
+            <p>Includes a Skip to main content link, <code>aria-label</code> and <code>title</code> tooltips on icon buttons, <code>aria-current="page"</code> states, and high-contrast <code>:focus-visible</code> outlines tested via Tab/Enter navigation.</p>
+          </article>
+
+          <article class="feat-card" data-cat="mobile">
+            <span class="feat-tag tag-mobile">Mobile UX</span>
+            <h3>Fixed 5-Tab Bottom Bar (&le; 599px)</h3>
+            <p>Compact 53px single-row mobile header plus fixed Home, Menu, Wishlist, Account, and Cart bottom bar with live item-count badge and safe clearance above floating cart bars and Checkout buttons.</p>
+          </article>
+
+          <article class="feat-card" data-cat="mobile">
+            <span class="feat-tag tag-mobile">Mobile UX</span>
+            <h3>My Account Hub &amp; Saved Addresses</h3>
+            <p>Warm profile card with inline Edit, 2&times;2 quick cards, clean settings list (no loans, credit cards, cashback wallets, or EMI), and Home/College/Hostel/Office/Other addresses with doorstep pin picker, checkout chips, and tap-only Share.</p>
+          </article>
+
+          <article class="feat-card" data-cat="mobile">
+            <span class="feat-tag tag-mobile">Mobile UX</span>
+            <h3>Regular / Bulk Orders, Reorder &amp; Ratings</h3>
+            <p>Segmented Regular and Bulk tabs, item preview (&amp; X more), View more orders pagination, one-tap Reorder at current server prices, and 5-star ratings strictly unlocked after delivery.</p>
+          </article>
+
+          <article class="feat-card" data-cat="owner">
+            <span class="feat-tag tag-owner">Owner &amp; Reports</span>
+            <h3>Billing, P&amp;L Reports &amp; SVG Charts</h3>
+            <p>In-store billing with percentage/flat discounts, GST, printable bills, waste tracking, daily/monthly/product Profit &amp; Loss reports, and custom offline SVG line and bar charts clearly distinguishing losses.</p>
+          </article>
+
+          <article class="feat-card" data-cat="owner">
+            <span class="feat-tag tag-owner">Owner &amp; Reports</span>
+            <h3>Menus, Combos, Fees &amp; Festival Themes</h3>
+            <p>Regular &amp; Bulk gathering menus (5 event types, pre-orderable combos, egg/eggless labels, 13 studio photos), online platform/delivery fees with free-delivery threshold, Star Membership &amp; birthday offers, and South Indian multi-faith festival themes respecting solemn days.</p>
+          </article>
+
+          <article class="feat-card" data-cat="security">
+            <span class="feat-tag tag-security">Security</span>
+            <h3>Hardened Auth, CSP &amp; Privacy Isolation</h3>
+            <p>Hashed passwords, CSRF tokens on every mutation, nonce-based CSP, scoped OpenStreetMap tile policy with <code>strict-origin-when-cross-origin</code>, rate limiting, owner setup code &amp; one-time invites, server-side role enforcement, and cost/profit hidden from customers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Screenshot Gallery -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Real App Screenshots</span>
+          <h2>Desktop, Narrow Window &amp; Mobile Gallery</h2>
+          <p class="section-sub">Click any screenshot to inspect it full-size. All captures come directly from the running Saranya Bakery app.</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="shot-card shot-wide" data-caption="Live HTTPS Demo Delivery Tracking (/demo-tracking) — Two-row desktop header, amber DEMO MODE banner, 5-step progress timeline, and 12/12 real OpenStreetMap street tiles.">
+            <button type="button" class="shot-btn" aria-label="Open screenshot: Live Demo Delivery Tracking">
+              <img src="assets/demo-tracking-desktop.png" alt="Live Demo Delivery Tracking page with OpenStreetMap tiles" loading="lazy">
+            </button>
+            <figcaption><strong>Live Demo Delivery Tracking</strong><span>Desktop · OpenStreetMap</span></figcaption>
+          </figure>
+
+          <figure class="shot-card shot-wide" data-caption="Desktop Order Detail & Tracking Split (/my-orders/33) — My Account sidebar, receipt & totals on the left, sticky 5-step timeline & Leaflet/OSM map with honest Waiting for GPS status on the right.">
+            <button type="button" class="shot-btn" aria-label="Open screenshot: Order Detail and Tracking">
+              <img src="assets/order-tracking-split.png" alt="Desktop order detail receipt alongside tracking map and sidebar" loading="lazy">
+            </button>
+            <figcaption><strong>Order Detail &amp; Tracking Split</strong><span>Desktop · 1280&times;800</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-caption="Two-Row Desktop Top Bar & Cart Side Panel (/cart, 1280x800) — Saranya logo, Account/Cart icons w/ live count, and Logout on row 1; address, links, Wishlist tag icon & search on row 2; sticky Order Summary on right.">
+            <button type="button" class="shot-btn" aria-label="Open screenshot: Desktop Cart Side Panel">
+              <img src="assets/cart-desktop.png" alt="Desktop cart view with two-row header and sticky order summary panel" loading="lazy">
+            </button>
+            <figcaption><strong>Two-Row Nav &amp; Cart Side Panel</strong><span>Desktop · 1280&times;800</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-caption="Narrow Desktop Responsive View (/cart, 670x740) — Uses two-row top navigation with zero bottom bar, zero horizontal overflow, and completely unobstructed Proceed to Checkout button.">
+            <button type="button" class="shot-btn" aria-label="Open screenshot: Narrow Desktop 670px View">
+              <img src="assets/cart-narrow-670.png" alt="Narrow desktop 670px cart view with top nav and no bottom bar" loading="lazy">
+            </button>
+            <figcaption><strong>Narrow Desktop (No Bottom Bar)</strong><span>Desktop · 670&times;740</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-caption="Owner Profit & Loss Reports — Daily P&L line chart, monthly bar chart, and product-wise profit comparison rendered with offline SVG charts.">
+            <button type="button" class="shot-btn" aria-label="Open screenshot: Owner P&L Reports">
+              <img src="assets/bakery-reports.png" alt="Owner profit and loss reports with SVG charts" loading="lazy">
+            </button>
+            <figcaption><strong>Owner P&amp;L Reports &amp; Charts</strong><span>Admin Panel</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-caption="Events, Offers & Star Specials — Festival offers, egg/eggless labels, Star-only deals, and automatic savings applied at checkout.">
+            <button type="button" class="shot-btn" aria-label="Open screenshot: Events and Star Offers">
+              <img src="assets/bakery-events.png" alt="Events and offers page showing festival specials" loading="lazy">
+            </button>
+            <figcaption><strong>Events &amp; Star Offers</strong><span>Storefront</span></figcaption>
+          </figure>
+
+          <figure class="shot-card shot-phone" data-caption="Mobile Home (390x844) — Compact 53px header, delivery address selector, search bar, category strip, offer banner, studio product photos, and fixed 5-tab bottom bar.">
+            <button type="button" class="shot-btn" aria-label="Open screenshot: Mobile Home">
+              <img src="assets/mobile-home.png" alt="Mobile home screen with fixed bottom navigation bar" loading="lazy">
+            </button>
+            <figcaption><strong>Mobile Home</strong><span>Phone · 390&times;844</span></figcaption>
+          </figure>
+
+          <figure class="shot-card shot-phone" data-caption="Mobile Order History (390x844) — Regular & Bulk segmented tabs, status badges, View bill, Reorder, and post-delivery Rate order buttons.">
+            <button type="button" class="shot-btn" aria-label="Open screenshot: Mobile My Orders">
+              <img src="assets/mobile-orders.png" alt="Mobile order history screen with Regular and Bulk tabs" loading="lazy">
+            </button>
+            <figcaption><strong>Mobile My Orders</strong><span>Phone · 390&times;844</span></figcaption>
+          </figure>
+
+          <figure class="shot-card shot-phone" data-caption="Mobile Cart (390x844) — Clear item summary and Proceed to Checkout button sitting 42px above the fixed bottom bar with zero overlap.">
+            <button type="button" class="shot-btn" aria-label="Open screenshot: Mobile Cart">
+              <img src="assets/mobile-cart.png" alt="Mobile cart view showing Proceed to Checkout above bottom bar" loading="lazy">
+            </button>
+            <figcaption><strong>Mobile Cart Clearance</strong><span>Phone · 390&times;844</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-caption="Customer Menu (/shop) — Studio bakery product photography, dietary chips (egg/eggless), wishlist bookmark, and live stepper controls.">
+            <button type="button" class="shot-btn" aria-label="Open screenshot: Bakery Menu">
+              <img src="assets/bakery-shop.png" alt="Saranya Bakery storefront menu with product photos" loading="lazy">
+            </button>
+            <figcaption><strong>Bakery Menu &amp; Combos</strong><span>Storefront</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
     <!-- Skills -->
-    <section id="skills" class="section section-alt">
+    <section class="section" id="skills">
       <div class="container">
-        <h2>Skills</h2>
+        <div class="section-head">
+          <span class="section-kicker">Skills</span>
+          <h2>Technical, Design &amp; Analytical Toolkit</h2>
+        </div>
+
         <div class="skills-grid">
           <article class="card skill-card">
             <h3>Technical</h3>
-            <ul class="tag-list">
-              <li>Python</li>
-              <li>SQL</li>
-              <li>Oracle Database</li>
-              <li>Core Java</li>
-            </ul>
+            <div class="skill-chips">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>Oracle Database</span>
+              <span>Core Java</span>
+            </div>
           </article>
 
           <article class="card skill-card">
             <h3>AI Skills</h3>
-            <ul class="tag-list">
-              <li>ChatGPT</li>
-              <li>Prompt Engineering</li>
-              <li>AI Tools</li>
-            </ul>
-          </article>
-
-          <article class="card skill-card">
-            <h3>Analytical Skills</h3>
-            <ul class="tag-list">
-              <li>Critical Thinking</li>
-              <li>Attention to Detail</li>
-              <li>Problem Solving</li>
-            </ul>
+            <div class="skill-chips">
+              <span>ChatGPT</span>
+              <span>Prompt Engineering</span>
+              <span>AI Tools</span>
+            </div>
           </article>
 
           <article class="card skill-card">
             <h3>Tools</h3>
-            <ul class="tag-list">
-              <li>GitHub</li>
-              <li>Figma</li>
-              <li>Canva</li>
-            </ul>
+            <div class="skill-chips">
+              <span>GitHub</span>
+              <span>Figma</span>
+              <span>Canva</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Analytical Skills</h3>
+            <div class="skill-chips">
+              <span>Critical Thinking</span>
+              <span>Attention to Detail</span>
+              <span>Problem Solving</span>
+            </div>
           </article>
 
           <article class="card skill-card">
             <h3>Communication</h3>
-            <ul class="tag-list">
-              <li>English Communication</li>
-              <li>Written Communication</li>
-            </ul>
+            <div class="skill-chips">
+              <span>English Communication</span>
+              <span>Written Communication</span>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="section">
-      <div class="container">
-        <h2>Projects</h2>
-        <article class="card project-card">
-          <div class="project-head-row">
-            <div>
-              <p class="project-kicker">Featured Project</p>
-              <h3>SARANYA BAKERY &mdash; Full-Stack Bakery Billing &amp; Online Ordering App</h3>
-            </div>
-            <span class="live-badge"><span class="live-dot" aria-hidden="true"></span>Live on Railway</span>
-          </div>
-
-          <p class="project-desc">
-            A mobile-friendly bakery platform built with Python, Flask, and SQLite featuring an
-            <strong>Owner Admin Panel</strong> and a <strong>Customer Panel</strong> in Indian rupees (&#8377;),
-            branded with a custom inline SVG <strong>Saranya</strong> dough-swirl, wheat-ear, and red thilak logo.
-          </p>
-
-          <div class="highlight-grid">
-            <div class="hl-card">
-              <h4>Owner &amp; Customer Split</h4>
-              <p>
-                Two-column login where the server decides roles from the database, CSRF protection,
-                rate limiting, nonce CSP, hashed single-use password resets, and secret-code owner
-                sign-up + one-time invites.
-              </p>
-            </div>
-
-            <div class="hl-card">
-              <h4>Storefront, Studio Photos &amp; Cart</h4>
-              <p>
-                Public <code>/shop</code> with 13 built-in studio bakery photos, inline
-                <code>+</code> &rarr; <code>&minus; qty +</code> stepper, pinned floating bottom
-                <strong>CART</strong> bar, wishlist, one-time in-app restock alerts (&ldquo;Remind me&rdquo;),
-                and Egg / Eggless labels.
-              </p>
-            </div>
-
-            <div class="hl-card">
-              <h4>Menu Combos, Events &amp; Bulk Orders</h4>
-              <p>
-                Combo for 1 Person, Combo for 2 People, Parties, House Parties, and Other Events
-                (shows All Events &amp; Gatherings first, then combos for all 5 gatherings). Separate
-                Bulk Orders Menu with owner approval before payment.
-              </p>
-            </div>
-
-            <div class="hl-card">
-              <h4>Pre-Orders, Charges &amp; Razorpay</h4>
-              <p>
-                Event Pre-Orders with notice period (including out-of-stock pre-order combos),
-                customer self-cancellation before prep with stock restore &amp; pending refund
-                tracking, online-only platform/delivery fees with free-delivery progress, and
-                Razorpay Test Mode verification.
-              </p>
-            </div>
-
-            <div class="hl-card hl-wide">
-              <h4>Billing, Loyalty, Themes &amp; Tests</h4>
-              <p>
-                <code>Decimal</code> GST &amp; discount math, immutable bills, rolling loyalty + Star
-                Membership subscription &amp; exact-birthday once-a-year offers, South Indian festive
-                themes, inline SVG profit &amp; loss charts with non-color-only loss markers, and
-                <strong>48 passing pytest tests</strong>.
-              </p>
-            </div>
-          </div>
-
-          <div class="shots-section">
-            <p class="shots-kicker">App Screenshots (Sample Data)</p>
-            <div class="shots-grid">
-              <figure class="shot">
-                <img src="assets/bakery-shop.png" alt="SARANYA BAKERY storefront menu showing studio product photos, inline stepper, and floating cart bar" loading="lazy">
-                <figcaption>Storefront Menu, Studio Photos &amp; Floating Cart Bar</figcaption>
-              </figure>
-              <figure class="shot">
-                <img src="assets/bakery-events.png" alt="SARANYA BAKERY Other Events tab displaying all 5 gathering categories and combos" loading="lazy">
-                <figcaption>Other Events &amp; Gathering Combos</figcaption>
-              </figure>
-              <figure class="shot">
-                <img src="assets/bakery-reports.png" alt="SARANYA BAKERY daily profit and loss report with inline SVG charts" loading="lazy">
-                <figcaption>Daily Profit &amp; Loss Report</figcaption>
-              </figure>
-              <figure class="shot">
-                <img src="assets/bakery-receipt.png" alt="SARANYA BAKERY printable tax invoice and GST receipt" loading="lazy">
-                <figcaption>Printable Receipt &amp; GST Breakdown</figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <ul class="tag-list tech-tags" aria-label="Technologies used">
-            <li>Python</li>
-            <li>Flask</li>
-            <li>SQLite</li>
-            <li>HTML / CSS / JS</li>
-            <li>pytest</li>
-            <li>Railway</li>
-          </ul>
-
-          <div class="cta-row project-links">
-            <a href="https://saranya-bakery-web-production.up.railway.app/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-              Live App &rarr;
-            </a>
-            <a href="https://github.com/gsrinya/saranya-bakery-billing" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
-              View on GitHub &rarr;
-            </a>
-          </div>
-
-          <p class="note mono-note">
-            Single Live URL: <a href="https://saranya-bakery-web-production.up.railway.app/" target="_blank" rel="noopener noreferrer">https://saranya-bakery-web-production.up.railway.app/</a>
-            &nbsp;&middot;&nbsp;
-            GitHub: <a href="https://github.com/gsrinya/saranya-bakery-billing" target="_blank" rel="noopener noreferrer">github.com/gsrinya/saranya-bakery-billing</a>
-          </p>
-        </article>
-      </div>
-    </section>
-
     <!-- Contact -->
-    <section id="contact" class="section section-alt">
-      <div class="container">
-        <h2>Contact</h2>
-        <div class="card contact-card">
-          <p class="contact-intro">
-            Feel free to reach out by email or explore my work on GitHub.
+    <section class="section section-contact" id="contact">
+      <div class="container contact-box">
+        <div>
+          <span class="section-kicker kicker-light">Get in Touch</span>
+          <h2>Let&rsquo;s connect about internships, projects &amp; collaborations</h2>
+          <p>
+            Reach me directly by email or explore my code and live deployed bakery platform on GitHub and Railway.
           </p>
-          <div class="contact-actions">
-            <a href="mailto:gsrinya@gmail.com" class="contact-item">
-              <span class="contact-label">Email</span>
-              <span class="contact-value" id="email-text">gsrinya@gmail.com</span>
-            </a>
-            <button type="button" class="btn btn-outline copy-btn" id="copy-email">Copy email</button>
-            <a href="https://github.com/gsrinya" class="contact-item" target="_blank" rel="noopener noreferrer">
-              <span class="contact-label">GitHub</span>
-              <span class="contact-value">github.com/gsrinya</span>
-            </a>
-          </div>
-          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
         </div>
+        <div class="contact-actions">
+          <a href="mailto:gsrinya@gmail.com" class="btn btn-light">gsrinya@gmail.com</a>
+          <button type="button" id="copy-email-btn" class="btn btn-glass" data-email="gsrinya@gmail.com">Copy Email</button>
+          <a href="https://www.linkedin.com/in/srinya-geddam-59747b403" target="_blank" rel="noopener noreferrer" class="btn btn-glass">LinkedIn &rarr;</a>
+          <a href="https://github.com/gsrinya" target="_blank" rel="noopener noreferrer" class="btn btn-glass">GitHub Profile &rarr;</a>
+        </div>
+        <div id="copy-status" class="copy-status" role="status" aria-live="polite"></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; 2026 GEDDAM SHRINYA SUSHEELA</p>
-      <a href="#top">Back to top &uarr;</a>
+      <span>&copy; 2026 Geddam Shrinya Susheela · B.Sc. Internet of Things</span>
+      <div class="footer-links">
+        <a href="https://saranya-bakery-web-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Live App</a>
+        <a href="https://saranya-bakery-web-production.up.railway.app/demo-tracking" target="_blank" rel="noopener noreferrer">Demo Tracking</a>
+        <a href="https://github.com/gsrinya/saranya-bakery-billing" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+      </div>
     </div>
   </footer>
 
-  <script>
-    (() => {
-      const toggle = document.getElementById("menu-toggle");
-      const nav = document.getElementById("site-nav");
-      if (toggle && nav) {
-        toggle.addEventListener("click", () => {
-          const open = nav.classList.toggle("open");
-          toggle.setAttribute("aria-expanded", String(open));
-        });
-        nav.querySelectorAll("a").forEach((link) => {
-          link.addEventListener("click", () => {
-            nav.classList.remove("open");
-            toggle.setAttribute("aria-expanded", "false");
-          });
-        });
-      }
+  <!-- Accessible Screenshot Lightbox -->
+  <div class="lightbox is-hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+    <button type="button" class="lb-close" id="lb-close" aria-label="Close viewer">&times;</button>
+    <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous screenshot">&lsaquo;</button>
+    <figure class="lb-figure">
+      <img id="lb-img" src="" alt="">
+      <figcaption id="lb-caption"></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next screenshot">&rsaquo;</button>
+  </div>
 
-      const copyBtn = document.getElementById("copy-email");
-      const status = document.getElementById("copy-status");
-      const email = "gsrinya@gmail.com";
-      if (copyBtn && status) {
-        copyBtn.addEventListener("click", async () => {
-          try {
-            await navigator.clipboard.writeText(email);
-            status.textContent = "Email address copied to clipboard.";
-          } catch {
-            status.textContent = "Email: " + email;
-          }
-        });
-      }
-    })();
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
